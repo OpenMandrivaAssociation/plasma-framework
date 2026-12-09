@@ -49,6 +49,7 @@ BuildRequires: cmake(KF5Parts)
 BuildRequires: cmake(KF5WidgetsAddons)
 BuildRequires: cmake(KF5Kirigami2)
 BuildRequires: cmake(ECM)
+BuildRequires: extra-cmake-modules-plasma5
 BuildRequires: cmake(KF5Archive)
 BuildRequires: cmake(KF5Config)
 BuildRequires: cmake(KF5ConfigWidgets)
